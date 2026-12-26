@@ -1,0 +1,435 @@
+/* ==========================================================================
+   Craybizz — Real Estate CRM Software Landing Page Styles
+   Extends ../styles.css and ../website-development-kota/kota.css
+   Zero external dependencies · Mobile-first · Reduced-motion safe
+   ========================================================================== */
+
+/* Product-style Hero Visual Composition (Real Nakshatra Map + Labeled Concept UI) */
+.re-hero-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.re-map-frame {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: var(--bg-dark);
+  border: 1px solid var(--border-light);
+  box-shadow: 0 28px 60px -30px rgba(23, 25, 33, 0.28);
+}
+
+.re-map-frame picture,
+.re-map-frame img {
+  width: 100%;
+  display: block;
+}
+
+.re-map-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: rgba(23, 25, 33, 0.86);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #f7f8fa;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.re-map-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #6b96ff;
+}
+
+.re-concept-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.re-concept-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.88);
+  border: 1px solid var(--border-light);
+  box-shadow: 0 14px 32px -24px rgba(23, 25, 33, 0.22);
+}
+
+.re-concept-card--dark {
+  background-color: var(--bg-dark);
+  border-color: var(--border-dark);
+  color: var(--text-on-dark);
+}
+
+.re-concept-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.re-concept-card--dark .re-concept-head {
+  color: var(--text-on-dark-muted);
+}
+
+.re-concept-pill {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.re-concept-card--dark .re-concept-pill {
+  background: rgba(53, 103, 255, 0.24);
+  color: #b8cdff;
+}
+
+.re-concept-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.re-concept-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 7px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.re-concept-card--dark .re-concept-row {
+  border-top-color: var(--border-dark);
+}
+
+.re-concept-row:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.re-concept-row strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.re-concept-card--dark .re-concept-row strong {
+  color: var(--text-on-dark);
+}
+
+.re-status {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.re-status--avail {
+  background: rgba(22, 163, 74, 0.12);
+  color: #166534;
+}
+
+.re-status--hold {
+  background: rgba(217, 119, 6, 0.14);
+  color: #92400e;
+}
+
+.re-status--booked {
+  background: rgba(53, 103, 255, 0.24);
+  color: #b8cdff;
+}
+
+.re-stage-disclaimer {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+}
+
+/* Problem cards (4-up grid) */
+.re-problem-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  background-color: var(--border-light);
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.re-problem-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(24px, 2.8vw, 34px);
+  background-color: var(--bg-primary);
+}
+
+.re-problem-num {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.re-problem-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.re-problem-card p {
+  font-size: 14.5px;
+  line-height: 1.58;
+  color: var(--text-muted);
+}
+
+/* Connected Sales Ecosystem Flow */
+.re-flow-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  position: relative;
+}
+
+.re-flow-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: clamp(24px, 3vw, 32px);
+  border-radius: 18px;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light);
+}
+
+.re-flow-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.re-flow-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.re-flow-step-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.re-flow-step h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.re-flow-step p {
+  font-size: 14.5px;
+  line-height: 1.58;
+  color: var(--text-secondary);
+}
+
+.re-flow-out {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.re-flow-sync-bar {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 16px 22px;
+  border-radius: 14px;
+  background-color: var(--bg-dark);
+  color: var(--text-on-dark);
+  font-size: 14px;
+}
+
+.re-flow-sync-bar span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #b8cdff;
+}
+
+/* Module cards (7 modules clean responsive grid) */
+.re-modules-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.re-module-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(22px, 2.6vw, 30px);
+  border-radius: 18px;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-primary);
+  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+}
+
+.re-module-card:hover {
+  border-color: var(--accent-border);
+  background-color: #fafbfc;
+}
+
+.re-module-card h3 {
+  font-size: 1.18rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.re-module-card p {
+  font-size: 14.5px;
+  line-height: 1.58;
+  color: var(--text-muted);
+}
+
+.re-module-tag {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+/* Safeguards split panel */
+.re-safeguard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.re-safeguard-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: clamp(24px, 3vw, 34px);
+  border-radius: 18px;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light);
+}
+
+.re-safeguard-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.re-safeguard-card p {
+  font-size: 14.5px;
+  line-height: 1.58;
+  color: var(--text-secondary);
+}
+
+/* Responsive overrides */
+@media (min-width: 560px) {
+  .re-concept-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .re-problem-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 760px) {
+  .re-modules-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .re-safeguard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .re-flow-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1120px) {
+  .re-problem-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .re-modules-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .re-module-card--wide {
+    grid-column: span 3;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .re-module-card--wide .re-module-tag {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+    white-space: nowrap;
+  }
+}

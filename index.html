@@ -51,6 +51,15 @@
 
   <link rel="stylesheet" href="./styles.css" />
 
+  <!-- Google tag (gtag.js) — GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MYXTM32GF8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MYXTM32GF8');
+  </script>
+
   <!-- Structured Data: Organization (Verified public business details only) -->
   <script type="application/ld+json">
   {
@@ -167,7 +176,7 @@
       <a href="#contact" class="btn btn--primary">
         Discuss a Project
       </a>
-      <a href="mailto:hello@craybizz.com" class="drawer-email">hello@craybizz.com · Kota, Rajasthan</a>
+      <a href="mailto:hello@craybizz.com" class="drawer-email" data-analytics-event="email_click" data-analytics-location="mobile_drawer">hello@craybizz.com · Kota, Rajasthan</a>
     </div>
   </div>
 
@@ -440,6 +449,9 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="project-link"
+                data-analytics-event="portfolio_click"
+                data-analytics-location="selected_work"
+                data-analytics-project="nakshatra"
               >
                 Visit live project
                 <svg viewBox="0 0 12 12" fill="none" aria-hidden="true">
@@ -482,6 +494,9 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="project-link"
+                data-analytics-event="portfolio_click"
+                data-analytics-location="selected_work"
+                data-analytics-project="mountain_tales"
               >
                 Visit live project
                 <svg viewBox="0 0 12 12" fill="none" aria-hidden="true">
@@ -630,6 +645,8 @@
               <a
                 href="mailto:hello@craybizz.com?subject=Project%20Enquiry%20%E2%80%94%20Craybizz"
                 class="btn btn--light"
+                data-analytics-event="email_click"
+                data-analytics-location="contact_band"
               >
                 Email hello@craybizz.com
                 <svg class="arrow-ne" viewBox="0 0 12 12" fill="none" aria-hidden="true">
@@ -641,6 +658,8 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn--whatsapp"
+                data-analytics-event="whatsapp_click"
+                data-analytics-location="contact_band"
               >
                 Chat on WhatsApp
                 <svg class="arrow-ne" viewBox="0 0 12 12" fill="none" aria-hidden="true">
@@ -655,7 +674,7 @@
               <span class="contact-label">Email</span>
               <div class="contact-value-line">
                 <span class="contact-value">
-                  <a href="mailto:hello@craybizz.com">hello@craybizz.com</a>
+                  <a href="mailto:hello@craybizz.com" data-analytics-event="email_click" data-analytics-location="contact_details">hello@craybizz.com</a>
                 </span>
                 <button
                   type="button"
@@ -673,7 +692,7 @@
               <span class="contact-label">Phone &amp; WhatsApp</span>
               <div class="contact-value-line">
                 <span class="contact-value">
-                  <a href="tel:+917296894475">+91 72968 94475</a>
+                  <a href="tel:+917296894475" data-analytics-event="phone_click" data-analytics-location="contact_details">+91 72968 94475</a>
                 </span>
               </div>
               <p class="contact-note">
@@ -731,16 +750,16 @@
             <li><a href="#work">Selected Work</a></li>
             <li><a href="#process">Our Process</a></li>
             <li><a href="#why-craybizz">Why Craybizz</a></li>
-            <li><a href="https://projects.nakshtraassociate.com/" target="_blank" rel="noopener noreferrer">Nakshatra (Live)</a></li>
-            <li><a href="https://www.mtexporta.com/" target="_blank" rel="noopener noreferrer">Mountain Tales (Live)</a></li>
+            <li><a href="https://projects.nakshtraassociate.com/" target="_blank" rel="noopener noreferrer" data-analytics-event="portfolio_click" data-analytics-location="footer" data-analytics-project="nakshatra">Nakshatra (Live)</a></li>
+            <li><a href="https://www.mtexporta.com/" target="_blank" rel="noopener noreferrer" data-analytics-event="portfolio_click" data-analytics-location="footer" data-analytics-project="mountain_tales">Mountain Tales (Live)</a></li>
           </ul>
         </div>
 
         <div>
           <h3 class="footer-col-title">Contact</h3>
           <ul class="footer-links">
-            <li><a href="mailto:hello@craybizz.com">hello@craybizz.com</a></li>
-            <li><a href="https://wa.me/917296894475?text=Hi%20Craybizz%2C%20I%20would%20like%20to%20discuss%20a%20digital%20project." target="_blank" rel="noopener noreferrer">+91 72968 94475 (WhatsApp)</a></li>
+            <li><a href="mailto:hello@craybizz.com" data-analytics-event="email_click" data-analytics-location="footer">hello@craybizz.com</a></li>
+            <li><a href="https://wa.me/917296894475?text=Hi%20Craybizz%2C%20I%20would%20like%20to%20discuss%20a%20digital%20project." target="_blank" rel="noopener noreferrer" data-analytics-event="whatsapp_click" data-analytics-location="footer">+91 72968 94475 (WhatsApp)</a></li>
             <li>Kota, Rajasthan, India</li>
           </ul>
         </div>

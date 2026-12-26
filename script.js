@@ -174,4 +174,49 @@
     }
     document.body.removeChild(temp);
   }
+
+  /* ── GA4 non-blocking custom click tracking ─────────────────── */
+  var ALLOWED_EVENTS = {
+    whatsapp_click: true,
+    phone_click: true,
+    email_click: true,
+    portfolio_click: true
+  };
+
+  if (!window.__craybizzAnalyticsBound) {
+    window.__craybizzAnalyticsBound = true;
+
+    document.addEventListener('click', function (e) {
+      if (window.craybizzAnalyticsConsent === false) return;
+      if (typeof window.gtag !== 'function') return;
+
+      var target = e.target && e.target.closest
+        ? e.target.closest('[data-analytics-event]')
+        : null;
+      if (!target) return;
+
+      var eventName = target.getAttribute('data-analytics-event');
+      if (!eventName || !ALLOWED_EVENTS[eventName]) return;
+
+      var params = {
+        page_path: window.location.pathname
+      };
+
+      var location = target.getAttribute('data-analytics-location');
+      if (location) {
+        params.cta_location = location;
+      }
+
+      var project = target.getAttribute('data-analytics-project');
+      if (project) {
+        params.project_name = project;
+      }
+
+      try {
+        window.gtag('event', eventName, params);
+      } catch (_) {
+        // Never block navigation if analytics fails
+      }
+    });
+  }
 })();
